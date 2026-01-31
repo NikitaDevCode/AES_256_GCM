@@ -1,0 +1,14 @@
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\bin\Debug\net10.0\AES_256_GCM.exe
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\bin\Debug\net10.0\AES_256_GCM.deps.json
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\bin\Debug\net10.0\AES_256_GCM.runtimeconfig.json
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\bin\Debug\net10.0\AES_256_GCM.dll
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\bin\Debug\net10.0\AES_256_GCM.pdb
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.AssemblyInfoInputs.cache
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.AssemblyInfo.cs
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.csproj.CoreCompileInputs.cache
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.dll
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\refint\AES_256_GCM.dll
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.pdb
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\AES_256_GCM.genruntimeconfig.cache
+D:\Development\Others_Projects\CSharp_Projects\AES_256_GCM\AES_256_GCM\obj\Debug\net10.0\ref\AES_256_GCM.dll
